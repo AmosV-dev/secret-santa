@@ -128,6 +128,8 @@ Unlike the SMS script, the Discord dry run **prints the full message text**. Use
 
 ## WhatsApp version (`secret_santa_whatsapp.py`)
 
+> **Just want the steps?** See [TLDR.md](TLDR.md).
+
 WhatsApp can't be automated for personal accounts, so this script opens each person's chat in **WhatsApp Web** with
 the message already typed. You check it and press send. Messages come from your own WhatsApp, with no verification,
 cost or length limits, and emoji are fine. Uses the same config (`phone` numbers) as the SMS script.
