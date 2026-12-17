@@ -1,0 +1,48 @@
+{
+  "budget": "£30",
+  "date": "Saturday 20th December",
+  "default_greeting": "Hi {giver}!",
+  "default_drawn": "You've drawn {recipient}!",
+  "participants": [
+    {
+      "name": "Alice",
+      "phone": "+447700900001",
+      "drawn": "You've drawn {recipient}! Anything with cats on it will go down a treat 🐱",
+      "discord_id": "100000000000000001"
+    },
+    {
+      "name": "Bob",
+      "phone": "+447700900002",
+      "greeting": "Oi {giver}, don't you dare buy socks again.",
+      "drawn": "You've drawn {recipient}. Hot sauce - the hotter the better 🌶️",
+      "discord_id": "100000000000000002"
+    },
+    {
+      "name": "Charlie",
+      "phone": "+447700900003",
+      "greeting": "Merry Christmas {giver}, you legend!",
+      "discord_id": "100000000000000003"
+    },
+    {
+      "name": "Dana",
+      "phone": "+447700900004",
+      "drawn": "You've drawn {recipient} - they love plants (the hard-to-kill kind) 🌱",
+      "discord_id": "100000000000000004"
+    },
+    {
+      "name": "Eve",
+      "phone": "+447700900005",
+      "discord_id": "100000000000000005"
+    }
+  ],
+  "exclusions": [
+    [
+      "Alice",
+      "Bob"
+    ],
+    [
+      "Charlie",
+      "Dana"
+    ]
+  ]
+}

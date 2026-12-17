@@ -1,0 +1,7 @@
+.env
+config.json
+__pycache__/
+config.*.json
+.whatsapp-session/
+
+!config.example.json
