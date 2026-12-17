@@ -1,0 +1,3 @@
+# Only needed for `secret_santa_whatsapp.py --auto`. Everything else is standard library.
+# After installing, also run: playwright install chromium
+playwright>=1.65

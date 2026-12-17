@@ -24,7 +24,7 @@ Check everyone is listed with the right number. `--hide` stops you seeing who dr
 ### A) You're taking part: send automatically and stay unspoiled
 
 ```bash
-pip install playwright && playwright install chromium                          # once
+pip install -r requirements.txt && playwright install chromium                # once
 python3 secret_santa_whatsapp.py --auto --show --seed xmas --test-to +447YOURNUMBER   # test: all messages go to you
 python3 secret_santa_whatsapp.py --auto --seed xmas                                    # real send
 ```

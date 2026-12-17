@@ -2,7 +2,7 @@
 
 Draws Secret Santa pairs (respecting exclusions) and tells each person who they've drawn, via Twilio SMS
 (`secret_santa.py`), Discord DMs (`secret_santa_discord.py`) or pre-filled WhatsApp chats (`secret_santa_whatsapp.py`).
-Pure Python standard library — no installs needed.
+Pure Python standard library — no installs needed, except WhatsApp `--auto` mode (`pip install -r requirements.txt`).
 
 ## Setup
 
@@ -173,7 +173,7 @@ Uses [Playwright](https://playwright.dev/python/) to drive its own Chromium brow
 waits for the tick, then **Delete for me** (the recipient keeps the message). It never prints message text.
 
 ```bash
-pip install playwright && playwright install chromium     # one-off, ~150 MB
+pip install -r requirements.txt && playwright install chromium     # one-off, ~150 MB
 
 python3 secret_santa_whatsapp.py --auto --show --seed xmas --test-to +447...   # 1st run: scan QR, test on yourself
 python3 secret_santa_whatsapp.py --auto --seed xmas                           # real send, hidden browser
